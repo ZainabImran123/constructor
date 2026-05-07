@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E Commerce Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg">
+<div class="navbar">
+    <div class="logo">ElectroShop</div>
+    <div class="nav-links">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./product.html">Product</a>
+        <a href="./contact.html">Contact</a>
+    </div>
+</div>
+    <form class="d-flex" role="search">
+      <select onchange="productChange()" name="products" id="productMenu">
+      <option value="">Select Product</option>
+      </select>
+      <select onchange="filterProduct()" name="category" id="categoryMenu">
+      <option value="">Select Category</option>
+      </select>
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </form>
+    </div>
+  </div>
+      </nav>
+</header>
+
+
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://vmart.pk/cdn/shop/files/sony_headphones_copy1.webp?v=1766578581&width=1770" class="a d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://vmart.pk/cdn/shop/files/Samsung_Watch_8_Desktop.webp?v=1759342542&width=1500" class="b d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://vmart.pk/cdn/shop/files/usa-c_wireless_copy1.webp?v=1766578794&width=1770" class="c d-block w-100" alt="...">
+    </div>
+  </div>
+  
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+    <div id="tsparticles" class="container">
+      <div class="row">
+        <div class="col9 mt-5 sidebar" id="sidebar"></div>
+        <div class="col-3 main-content">
+          <h1 class=" text text-center">All Products</h1>
+          <div
+            id="allCards"
+            class="mt-2 row row-cols-1 row-cols-md-3 g-4"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="allCards" class="row"></div>
+  
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
